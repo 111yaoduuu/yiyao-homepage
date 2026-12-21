@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vibe Coding · Yiyao Du</title>
+<link rel="stylesheet" href="assets/academic-glass.css"><link rel="stylesheet" href="vibe.css"></head>
+<body class="project"><main>
+<nav><a href="index.html#vibe" data-en="Back to Yiyao Du">返回杜奕瑶的主页</a><button id="switch">EN</button></nav>
+<div class="lead"><b>VIBE CODING</b><h1 data-en="AI-assisted prototyping">AI 辅助原型开发</h1><p>杜奕瑶 · Yiyao Du</p></div>
+<figure><figcaption data-en="Demo video coming soon">演示视频即将上线</figcaption></figure>
+<video hidden controls playsinline preload="metadata" aria-label="项目演示 / Project demo"></video>
+<section class="copy"><h2 data-en="About the project">项目简介</h2>
+<p data-en="I use ChatGPT, Claude and Codex to explore product requirements, prototype interactions and build agent demos. The recording will show how the prototype responds to user input.">我用 ChatGPT、Claude 和 Codex 梳理产品需求、设计交互原型并搭建智能体演示。后续录屏会展示从用户输入到原型反馈的完整过程。</p></section>
+</main><script>
+let en=false;try{en=localStorage.getItem('yd-lang')==='en';document.documentElement.dataset.theme=localStorage.getItem('yd-theme')||'light'}catch{}
+const btn=document.querySelector('#switch');
+function render(){document.documentElement.lang=en?'en':'zh-CN';btn.textContent=en?'中':'EN';document.querySelectorAll('[data-en]').forEach(el=>{el.dataset.cn??=el.textContent;el.textContent=en?el.dataset.en:el.dataset.cn})}
+btn.onclick=()=>{en=!en;render();try{localStorage.setItem('yd-lang',document.documentElement.lang)}catch{}};render();
+const video=document.querySelector('video'),videoFile='';
+if(videoFile){video.onloadedmetadata=()=>{video.hidden=false;document.querySelector('figure').hidden=true};video.src=videoFile}
+</script></body></html>

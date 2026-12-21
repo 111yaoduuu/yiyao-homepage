@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="480" viewBox="0 0 744 480">
+<rect width="744" height="480" fill="#f1f6fb"/><g font-family="Arial,sans-serif" fill="#17385c"><text x="44" y="82" font-size="50" font-weight="bold">ClassCycleGAN</text>
+<path d="M44 120H700M374 157V415" stroke="#bbccdc" stroke-width="2"/>
+<g font-size="29"><text x="44" y="196">Peak PSNR gain</text><text x="407" y="196">Training time</text></g>
+<g font-size="69" font-weight="bold" fill="#206798"><text x="40" y="298">+15.38</text><text x="404" y="298">−62.8%</text></g><text x="278" y="298" font-size="30">dB</text>
+<g font-size="25" fill="#435f79"><text x="44" y="372">vs. CycleGAN</text><text x="407" y="372">vs. diffusion baseline</text></g></g></svg>

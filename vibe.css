@@ -1,0 +1,23 @@
+.vcard{display:grid;grid-template-columns:28% 1fr;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.vcard img{width:100%;display:block;border-radius:13px;transition:transform .25s}
+.vcard img:hover{transform:scale(1.03)}
+.vcard h3,.vcard p{margin:5px 0}.vcard h3 a{color:var(--ink);font-size:18px}
+.vcard p{color:var(--secondary);line-height:1.6}
+.vcard .vhome{display:inline-flex;align-items:center;gap:6px;text-decoration:underline;text-underline-offset:3px}
+body.project{padding:0 6% 60px;background:var(--page);color:var(--ink);font:17px/1.8 var(--site-font),sans-serif}
+.project main{max-width:940px;margin:auto}
+.project nav{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:18px 0}
+.project a{color:var(--accent);text-decoration:none}
+.project button{background:var(--glass);border:1px solid var(--line);border-radius:40px;color:var(--ink);padding:10px 16px}
+.project .lead{text-align:center;padding:48px 0 30px}
+.project h1{font-size:clamp(32px,5vw,56px);line-height:1.2;letter-spacing:-.025em;margin:12px 0}
+.project .lead b{font-size:14px;letter-spacing:.18em;color:var(--accent)}
+.project .copy{max-width:740px;margin:32px auto}
+.project h2{font-size:24px;margin:0 0 8px}
+.project p{margin:0;color:var(--secondary)}
+.project video,.project figure{width:100%;aspect-ratio:16/9;display:block;border-radius:22px;background:#102338 url(images/vibe.svg) center/cover;position:relative;margin:0;overflow:hidden}
+.project figcaption{position:absolute;bottom:4%;color:#fff;left:0;right:0;text-align:center;font-size:14px}
+.project [hidden]{display:none!important}
+@media(max-width:560px){.vcard{grid-template-columns:1fr;gap:12px}.project .lead{padding:32px 0 20px}.project figcaption{font-size:12px;bottom:2%}}
+.vcard .query-cover{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.vcard .query-cover img{aspect-ratio:16/9;object-fit:contain;padding:8%;box-sizing:border-box}
